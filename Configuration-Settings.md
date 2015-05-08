@@ -2,11 +2,13 @@
 
 A set of options are given to personalize your Vagrant Development Environment to your needs. Listed in categories below.
 
-
-
-
-
-
+'
+'
+'
+'
+'
+'
+'
 ## General
 | Setting                         	| Description                                                                                                                                                      	| Type    	| Default                 	|
 |---------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------	|-------------------------	|
